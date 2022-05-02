@@ -1,3 +1,8 @@
+# About
+
+Git_r_done an app to track the tasks that need done, so you can organize, track, add, complete the things in your workflow so you can Git r don
+
+
 # Feature List
 
 ## 1. User Creation and Login on Homepage
