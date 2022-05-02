@@ -12,6 +12,8 @@
 * Logged-in users can see deleted tasks (trash).
 
 ## 4. List of Tasks
+* Logged-in users can see the lists they have created and it's related tasks
+* Logged-in users can add more tasks to these lists
 
 ## 5. List Summary
 * Logged-in users can see the total time to complete all tasks in the list.
