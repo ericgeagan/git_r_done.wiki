@@ -2,18 +2,22 @@
 
 ## 1. User Creation and Login on Homepage
 * Users can sign up, log in, and log out.
-* Homepage with
+* Landing page with basic info about the site.
 
 ## 2. Data Hosting
 
 ## 3. Inbox List of All Tasks
-* Users can see today's, tomorrow's, and this week's tasks
-* Users can see tasks given to others
-* Users can see deleted tasks (trash)
+* Logged-in users can see today's, tomorrow's, and this week's tasks.
+* Logged-in users can see tasks given to others.
+* Logged-in users can see deleted tasks (trash).
 
 ## 4. List of Tasks
 
 ## 5. List Summary
-* Users can see 
+* Logged-in users can see the total time to complete all tasks in the list.
+* Logged-in users can see the total number of tasks.
+* Logged-in users can see the number of tasks completed.
+* Logged-in users can see other extra statistics about the list.
 
 ## 6. Priority Tags
+* Logged-in users can add numeric values to represent urgency.
