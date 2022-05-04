@@ -23,11 +23,11 @@ Git_r_done an app to track the tasks that need done, so you can organize, track,
 * Logged-in users can see the lists they have created and it's related tasks
 * Logged-in users can add more tasks to these lists
 
-## 5. List Summary
+## 5. (Bonus) Priority Tags
+* Logged-in users can add numeric values to represent urgency.
+
+## 6. (Bonus) List Summary
 * Logged-in users can see the total time to complete all tasks in the list.
 * Logged-in users can see the total number of tasks.
 * Logged-in users can see the number of tasks completed.
 * Logged-in users can see other extra statistics about the list.
-
-## 6. Priority Tags
-* Logged-in users can add numeric values to represent urgency.
