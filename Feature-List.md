@@ -23,8 +23,9 @@ Git_r_done an app to track the tasks that need done, so you can organize, track,
 * Logged-in users can create, update, and delete lists.
 * Logged-in users can add more tasks to these lists.
 
-## 5. (Bonus) Priority Tags
-* Logged-in users can add numeric values to represent urgency.
+## 5. (Bonus) Tags
+* Logged-in users can create, update, and delete tags.
+* Logged-in users can add tags to tasks to allow additional filtering.
 
 ## 6. (Bonus) List Summary
 * Logged-in users can see the total time to complete all tasks in the list.
