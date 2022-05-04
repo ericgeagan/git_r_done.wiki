@@ -6,22 +6,22 @@ Git_r_done an app to track the tasks that need done, so you can organize, track,
 # Feature List
 
 ## 1. User Creation and Login on Homepage
-
 * Users can sign up, log in, and log out.
 * Landing page with basic info about the site.
-* ( maybe cancel registration buttons)
-* (navbar, icons, buttons, footer)
+* (maybe cancel registration buttons).
+* (navbar, icons, buttons, footer).
 
 ## 2. Data Hosting
 
 ## 3. Inbox List of All Tasks
 * Logged-in users can see today's, tomorrow's, and this week's tasks.
-* Logged-in users can see tasks given to others.
 * Logged-in users can see deleted tasks (trash).
+* Logged-in users can create, update, and delete tasks.
 
 ## 4. List of Tasks
-* Logged-in users can see the lists they have created and it's related tasks
-* Logged-in users can add more tasks to these lists
+* Logged-in users can see the lists they have created and it's related tasks.
+* Logged-in users can create, update, and delete lists.
+* Logged-in users can add more tasks to these lists.
 
 ## 5. (Bonus) Priority Tags
 * Logged-in users can add numeric values to represent urgency.
