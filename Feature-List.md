@@ -6,8 +6,11 @@ Git_r_done an app to track the tasks that need done, so you can organize, track,
 # Feature List
 
 ## 1. User Creation and Login on Homepage
+
 * Users can sign up, log in, and log out.
 * Landing page with basic info about the site.
+* ( maybe cancel registration buttons)
+* (navbar, icons, buttons, footer)
 
 ## 2. Data Hosting
 
