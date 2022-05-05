@@ -26,7 +26,7 @@
     * I can log out of my account and be redirected to a login/home page
       * So that I can easily log out to keep my information secure.
 
-## Tasks
+# Tasks
 
 ### Create Tasks
 * As a logged in user, I want to be able to post new Tasks with the appropriate details
@@ -56,7 +56,7 @@
     * I can click "Delete" to permanently delete a Task I have posted.
       * So that when I no longer need a task or the task was one time use.
 
-## Lists
+# Lists
 
 ### Create Lists
 * As a logged in user, I want to be able to post new Lists with the appropriate details
@@ -86,7 +86,7 @@
     * I can click "Delete" to permanently delete a List I have posted.
       * So that when I no longer need a List, I can get rid of it.
 
-## Tags
+# Tags
 
 ### Create Tags
 * As a logged in user, I want to be able to create new tags with the appropriate details
