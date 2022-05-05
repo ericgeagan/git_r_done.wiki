@@ -1,3 +1,1 @@
-# Database Schema
-
-## `users`
+![](https://gyazo.com/1504da466ef8c92b73a88082de09f1ef)
