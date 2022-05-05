@@ -86,7 +86,7 @@
     * I can click "Delete" to permanently delete a List I have posted.
       * So that when I no longer need a List, I can get rid of it.
 
-# Tags
+# Tags (Bonus)
 
 ### Create Tags
 * As a logged in user, I want to be able to create new tags with the appropriate details
