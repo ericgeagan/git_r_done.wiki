@@ -69,7 +69,7 @@
   * When I'm on the `/lists`, `/users/:userId/lists` page:
     * I can view all uncompleted and completed lists.
       * So that I can view everything I need to do
-* As a logged in user, I want to be able to view a specific task and its details.
+* As a logged in user, I want to be able to view a specific list and its details.
   * When I'm on the `/lists/:listId` page:
     * I can view the content of the List, as well as its attributes.
       * So that I can view the expanded details of the specific task and edit it if need be
