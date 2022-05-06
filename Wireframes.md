@@ -2,10 +2,10 @@
 ![](https://files.slack.com/files-pri/T03GU501J-F03ESUKS7HP/image.png)
 
 ## Tasks Page
-![](https://files.slack.com/files-pri/T03GU501J-F03DTSB1JBC/image.png)
+![](https://files.slack.com/files-pri/T03GU501J-F03DTSB1JBC/image.png?pub_secret=406b8ca33f)
 
 ## Sign Up 
-![](https://app-academy.slack.com/files/U02HEB8VB1T/F03E7QNP678/image.png)
+![](https://files.slack.com/files-pri/T03GU501J-F03E7QNP678/image.png?pub_secret=6a4016c550)
 
 ## Log In
-![](https://slack-files.com/T03GU501J-F03DZSCDYG7-6cdff0a680)
+![](https://files.slack.com/files-pri/T03GU501J-F03DZSCDYG7/image.png?pub_secret=6cdff0a680)
